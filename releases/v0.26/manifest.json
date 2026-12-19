@@ -1,0 +1,28 @@
+{
+  "project": "好奇心图书馆｜1980年代版《十万个为什么》",
+  "release_version": "v0.26",
+  "source_date": "2026-12-18",
+  "status": "source_files_located_and_sha256_verified; github_payload_upload_pending",
+  "artifacts": [
+    {
+      "file": "十万个为什么_全14册合订本_v0.26.html",
+      "bytes": 249767108,
+      "sha256": "bb2e504c494b6aaaa2b4a773a686bc9492b3f79684f891737c54682cee9e046f",
+      "purpose": "14-volume single-file offline HTML with text, pinyin, notes and embedded scan images"
+    },
+    {
+      "file": "十万个为什么_全14册合订本_v0.26.epub",
+      "bytes": 313978345,
+      "sha256": "95003e68ab1196c9a801f7e6cf4b00b808989847f2e17ae404109831f6d44dbd",
+      "purpose": "14-volume EPUB"
+    },
+    {
+      "file": "十万个为什么_专题逐篇复核清单_v0.26.html",
+      "bytes": 2591558,
+      "sha256": "79faac9a9df10f74c22885ba85226a4081aac2f4f98d7c8ba026beebaf2c1008",
+      "purpose": "topic-by-topic review register"
+    }
+  ],
+  "later_increment": "v0.27 science-review note exists separately and is not merged into v0.26; do not label v0.26 artifacts as v0.27",
+  "publication_note": "These checksums are computed from the materialized Library files. Files are not yet uploaded to GitHub; do not claim public distribution or Pages deployment."
+}
