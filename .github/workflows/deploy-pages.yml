@@ -25,8 +25,12 @@ jobs:
             echo "::error::Missing site/index.html. Do not deploy the old upstream mirror as v0.26."
             exit 1
           fi
-          if [ ! -d site/assets ] && [ ! -d site/电子版 ]; then
-            echo "::error::Missing reader data/assets. v0.26 payload is incomplete."
+          has_payload() {
+            [[ -d "$1" && ! -L "$1" ]] &&
+              [[ -n "$(find "$1" -type f -size +0c ! -path '*/.*' -print -quit)" ]]
+          }
+          if ! has_payload site/assets && ! has_payload site/电子版; then
+            echo "::error::Expected a non-empty reader file in site/assets or site/电子版."
             exit 1
           fi
           touch site/.nojekyll
